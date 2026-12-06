@@ -1,21 +1,24 @@
 {
   "disclaimer": "Indicative observed prices, not guaranteed bookable fares; confirm price and baggage on booking site.",
-  "errors": [],
-  "history_observations": 468,
+  "errors": [
+    "DUS->JFK FlightsNotFound: no flights found; received error",
+    "EIN->BKK FlightsNotFound: no flights found; received error"
+  ],
+  "history_observations": 469,
   "offers": [
     {
       "baggage": "unknown",
       "baseline_eur": null,
       "cabin": "economy",
       "carrier": "Ryanair",
-      "checked_at": "2026-12-06T02:41:35+00:00",
+      "checked_at": "2026-12-06T14:39:25+00:00",
       "departure_date": "2027-02-28",
       "destination": "BCN",
       "evidence_days": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjgoAWoFEgNDUkxyBRIDQkNOGhwSCjIwMjctMDMtMDUoAWoFEgNCQ05yBRIDQ1JMQgEBSAGIAQGYAQE=&hl=en-US&curr=EUR",
       "origin": "CRL",
       "potential_deal": false,
-      "price_eur": 137.0,
+      "price_eur": 136.0,
       "return_date": "2027-03-05",
       "saving_eur": null,
       "saving_pct": null,
@@ -131,9 +134,9 @@
     }
   ],
   "queries_attempted": 3,
-  "scanned_offers": 9,
+  "scanned_offers": 2,
   "schema_version": 1,
   "source": "fast-flights",
-  "status": "ok",
-  "updated_at": "2026-12-06T02:41:35+00:00"
+  "status": "partial",
+  "updated_at": "2026-12-06T14:39:25+00:00"
 }
