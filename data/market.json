@@ -1,9 +1,9 @@
 {
   "disclaimer": "Indicative observed prices, not guaranteed bookable fares; confirm price and baggage on booking site.",
   "errors": [
-    "CRL->BCN IndexError: list index out of range",
+    "CRL->BCN AttributeError: 'NoneType' object has no attribute 'text'",
     "DUS->JFK AttributeError: 'NoneType' object has no attribute 'text'",
-    "AMS->FCO AttributeError: 'NoneType' object has no attribute 'text'"
+    "BRU->MAD IndexError: list index out of range"
   ],
   "history_observations": 525,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2026-12-16T21:54:28+00:00"
+  "updated_at": "2026-12-17T11:53:07+00:00"
 }
