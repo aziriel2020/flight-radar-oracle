@@ -1,8 +1,8 @@
 {
   "disclaimer": "Indicative observed prices, not guaranteed bookable fares; confirm price and baggage on booking site.",
   "errors": [
-    "DUS->NRT IndexError: list index out of range",
-    "DUS->MAD IndexError: list index out of range",
+    "DUS->NRT AttributeError: 'NoneType' object has no attribute 'text'",
+    "DUS->MAD FlightsNotFound: no flights found; received error",
     "DUS->JFK IndexError: list index out of range"
   ],
   "history_observations": 478,
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2026-12-23T12:38:15+00:00"
+  "updated_at": "2026-12-23T19:41:07+00:00"
 }
