@@ -3,7 +3,7 @@
   "errors": [
     "DUS->NRT IndexError: list index out of range",
     "DUS->MAD IndexError: list index out of range",
-    "DUS->BCN IndexError: list index out of range"
+    "DUS->BCN FlightsNotFound: no flights found; received error"
   ],
   "history_observations": 478,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2026-12-24T12:45:15+00:00"
+  "updated_at": "2026-12-24T19:39:02+00:00"
 }
