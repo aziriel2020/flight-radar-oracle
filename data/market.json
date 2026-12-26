@@ -3,7 +3,7 @@
   "errors": [
     "DUS->NRT IndexError: list index out of range",
     "DUS->MAD IndexError: list index out of range",
-    "EIN->FCO IndexError: list index out of range"
+    "CRL->FCO IndexError: list index out of range"
   ],
   "history_observations": 478,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2026-12-25T19:26:22+00:00"
+  "updated_at": "2026-12-26T01:41:27+00:00"
 }
