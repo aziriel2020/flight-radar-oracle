@@ -3,7 +3,7 @@
   "errors": [
     "DUS->NRT IndexError: list index out of range",
     "DUS->MAD IndexError: list index out of range",
-    "ORY->JFK IndexError: list index out of range"
+    "CDG->RAK IndexError: list index out of range"
   ],
   "history_observations": 478,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2026-12-27T18:34:11+00:00"
+  "updated_at": "2026-12-28T01:37:44+00:00"
 }
