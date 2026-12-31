@@ -3,7 +3,7 @@
   "errors": [
     "DUS->NRT IndexError: list index out of range",
     "DUS->MAD IndexError: list index out of range",
-    "BRU->OPO IndexError: list index out of range"
+    "BRU->OPO AttributeError: 'NoneType' object has no attribute 'text'"
   ],
   "history_observations": 478,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2026-12-31T01:54:11+00:00"
+  "updated_at": "2026-12-31T13:26:25+00:00"
 }
