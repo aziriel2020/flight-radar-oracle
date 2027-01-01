@@ -1,8 +1,9 @@
 {
   "disclaimer": "Indicative observed prices, not guaranteed bookable fares; confirm price and baggage on booking site.",
   "errors": [
-    "DUS->MAD IndexError: list index out of range",
-    "BRU->OPO AttributeError: 'NoneType' object has no attribute 'text'"
+    "DUS->NRT AttributeError: 'NoneType' object has no attribute 'text'",
+    "DUS->MAD AttributeError: 'NoneType' object has no attribute 'text'",
+    "AMS->FCO FlightsNotFound: no flights found; received error"
   ],
   "history_observations": 480,
   "offers": [
@@ -50,9 +51,9 @@
     }
   ],
   "queries_attempted": 3,
-  "scanned_offers": 3,
+  "scanned_offers": 0,
   "schema_version": 1,
   "source": "fast-flights",
-  "status": "partial",
-  "updated_at": "2026-12-31T20:40:09+00:00"
+  "status": "error",
+  "updated_at": "2027-01-01T02:04:48+00:00"
 }
