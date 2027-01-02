@@ -2,8 +2,8 @@
   "disclaimer": "Indicative observed prices, not guaranteed bookable fares; confirm price and baggage on booking site.",
   "errors": [
     "DUS->NRT IndexError: list index out of range",
-    "DUS->MAD AttributeError: 'NoneType' object has no attribute 'text'",
-    "AMS->FCO IndexError: list index out of range"
+    "DUS->MAD IndexError: list index out of range",
+    "ORY->ATH AttributeError: 'NoneType' object has no attribute 'text'"
   ],
   "history_observations": 480,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2027-01-01T13:54:53+00:00"
+  "updated_at": "2027-01-02T02:10:35+00:00"
 }
