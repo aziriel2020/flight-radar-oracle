@@ -3,7 +3,7 @@
   "errors": [
     "DUS->NRT IndexError: list index out of range",
     "DUS->MAD IndexError: list index out of range",
-    "ORY->ATH AttributeError: 'NoneType' object has no attribute 'text'"
+    "ORY->ATH IndexError: list index out of range"
   ],
   "history_observations": 480,
   "offers": [],
@@ -12,5 +12,5 @@
   "schema_version": 1,
   "source": "fast-flights",
   "status": "error",
-  "updated_at": "2027-01-02T12:36:11+00:00"
+  "updated_at": "2027-01-02T19:05:40+00:00"
 }
